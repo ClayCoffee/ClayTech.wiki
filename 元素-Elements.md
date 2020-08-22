@@ -9,6 +9,8 @@
 目前,由硅元素合成的硅锭是合成火箭的必备材料.  
 其余用途还在开发中
 
+** English Version **
+
 ## Crafting
 Elements can be crafted by `Clay Element Extracter` and `Experimental Table`.
 The element extraction machine has two input slots and one output slot. The first input slot is placed in the corresponding block, and the second input slot is placed in the element unit.
