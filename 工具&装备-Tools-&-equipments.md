@@ -4,8 +4,10 @@
 ## 装备
 同上.
 
+** English Version **
+
 # Tools
-ClayTech added some tools. Most of the tools need `clay fusion machine` to craft. The method of use is the same as that of the Electric Cauldron, please check yourself.
+ClayTech added some tools. Most of the tools need `Clay Fusion Machine` to craft. The method of use is the same as that of the Electric Cauldron, please check yourself.
 
 # Equipments
 Same as above.
