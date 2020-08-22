@@ -62,48 +62,49 @@
 
 # Enable or disable a planet (for the server owners)
 ## Description
-ClayTech added some planets. However, these planets will be not enabled by default. You can open the `planets.yml` file in the plugin configuration folder and modify the value of the corresponding planet to `true`.
+ClayTech added some planets. However, these planets will be not enabled by default. You can open the `planets.yml` file in the plugin configuration folder and modify the value of the corresponding planet to `true`.  
 ## Example
-For example, I want to enable the planet `CMoon` and edit the planet configuration file (planets.yml). The content in it should be similar to this:
-`world: true`
-`CMoon: false`
-`world-spawnMobs: true` #Whether to spawn monsters, can be customized
-`CMoon-spawnMobs: false`
+For example, I want to enable the planet `CMoon` and edit the planet configuration file (planets.yml). The content in it should be similar to this:  
+`world: true`  
+`CMoon: false`  
+`world-spawnMobs: true` #Whether to spawn monsters, can be customized  
+`CMoon-spawnMobs: false`  
 Just modify the `false` in `CMoon` to `true` and restart the server to enable the planet. Disabling planets is the same way.
 
 # Go to a planet (for the player)
 ## Description
 After the server owner activates a planet, how should he go? ClayTech added a bunch of machines and resources to make rockets and fuel.
-About the rocket machine:
+About the rocket machine:  
+They are:    
+`Rocket Launcher`- Launch a rocket, hold a rocket filled with enough fuel in your hand,and then right-click the machine, and select a target planet to launch.  
+`Rocket Assembler`- Assemble a rocket, put in the blueprint (not required for the first tier rockets) and the recipe according to the recipe book.  
+`Rocket Fuel Genetator` - To make rocket fuel, put the resource `Clay Fuel` and other items to make fuel.  
+`Rocket Fuel Injector` - inject fuel into the rocket.  
+** Except for the rocket launcher, all the above machines need enough power to start operation  
+Regarding rocket fuel:  
 They are:  
-`Rocket Launcher`- Launch a rocket, hold a rocket filled with enough fuel in your hand,and then right-click the machine, and select a target planet to launch.
-`Rocket Assembler`- Assemble a rocket, put in the blueprint (not required for the first tier rockets) and the recipe according to the recipe book.
-`Rocket Fuel Genetator` - To make rocket fuel, put the resource `Clay Fuel` and other items to make fuel.
-`Rocket Fuel Injector` - inject fuel into the rocket.
-** Except for the rocket launcher, all the above machines need enough power to start operation
-Regarding rocket fuel:
-They are:  
-`Mixed rocket fuel` - used to inject fuel into the rocket, five fuel points can be injected at a time
-Calculation formula required for fuel:
-Suppose the distance is d, and the required fuel should be `25+d`. For example, if the distance between the overworld and the moon is `100`ly, the required fuel should be 100+25=`125` fuel points.
+`Mixed rocket fuel` - used to inject fuel into the rocket, five fuel points can be injected at a time  
+Calculation formula required for fuel:  
+Suppose the distance is d, and the required fuel should be `25+d`. For example, if the distance between the overworld and the moon is `100`ly, the required fuel should be 100+25=`125` fuel points.  
 ** In addition, for non-livable planets, spacesuits with corresponding hazard levels must be manufactured. Spacesuits can be used on any planet with hazard levels equal to or less than its protection level. The spacesuits need to be injected with oxygen, and the `Spacesuit Oxygen Injector` is required. When the machine working, it consumes an extra leaf block which is a block higher than the machine, and it consumes every time when it starts injecting. The spacesuits have a total of 4 pieces of equipment. If you don’t wear it properly or you don’t have enough oxygen, you will suffer 5 points of damage per second. **
 **In addition, please note that bring the enough fuel for the return and the Rocket Fuel Injecter, otherwise you may be trapped on the planet. **
 ## Example  
 Make the corresponding machine and rocket materials, assemble the rocket and inject fuel, craft a spacesuit and inject oxygen, and go to the planet you want through the rocket launcher.
 # The characteristics of the planet
 ## Description  
-After reaching the planet, you will be given an indefinite time (until you leave the planet) jump boost buff, and the buff level will be determined according to the planet's gravity. Assuming that the gravity of the planet is 1/nG, the buff level should be `n-1`.
-In addition, liquids cannot be placed on cold planets (except for cauldrons and Slimefun crucibles, because of the characteristics, you know). Attempts to place water liquids will cause the water source block to turn into blue ice, and attempts to place lava will cause the lava source block to turn into obsidian.
+After reaching the planet, you will be given an indefinite time (until you leave the planet) jump boost buff, and the buff level will be determined according to the planet's gravity. Assuming that the gravity of the planet is 1/nG, the buff level should be `n-1`.  
+In addition, liquids cannot be placed on cold planets (except for cauldrons and Slimefun crucibles, because of the characteristics, you know).  
+Attempts to place water liquids will cause the water source block to turn into blue ice, and attempts to place lava will cause the lava source block to turn into obsidian.  
 There will be a different distribution of minerals on each planet. See the next section for details.
 # Planet
 ## Moon
-As a moon of the overworld, the moon is 100 ly away from it. It is not livable and cold, and its hazard level is level 1. There are white lunar rocks on the surface of the moon, and in some extremely low places (y≤66), there will be lava lakes. (Why doesn't the lava here turn into obsidian? Because it is too hot) (crossed out)
-The moon is distributed with the following ores:
-`Diamond ore` - more, the y-axis is random, at most 12 are generated at a time, and at least 7 are generated
-`Coal ore` - super many, y-axis is random, at most 18 generated at a time, at least 12 generated
-`Clay fusion ore` - Generally, the y-axis is random, at most 6 are generated at a time, at least 3 are generated, and the most distributed at Y=15
-`Copper ore` - Generally, the y-axis is random, at most 8 generated at a time, at least 5 generated
-`Krip Rock` - rare, generated in places where 20≤y≤30. At most 6 will be generated at a time, and at least 3 will be generated
+As a moon of the overworld, the moon is 100 ly away from it. It is not livable and cold, and its hazard level is level 1. There are white lunar rocks on the surface of the moon, and in some extremely low places (y≤66), there will be lava lakes. (Why doesn't the lava here turn into obsidian? Because it is too hot) (crossed out)  
+The moon is distributed with the following ores:  
+`Diamond ore` - more, the y-axis is random, at most 12 are generated at a time, and at least 7 are generated  
+`Coal ore` - super many, y-axis is random, at most 18 generated at a time, at least 12 generated  
+`Clay fusion ore` - Generally, the y-axis is random, at most 6 are generated at a time, at least 3 are generated, and the most distributed at Y=15  
+`Copper ore` - Generally, the y-axis is random, at most 8 generated at a time, at least 5 generated  
+`Krip Rock` - rare, generated in places where 20≤y≤30. At most 6 will be generated at a time, and at least 3 will be generated  
 **The moon should be your first planet to land, because it is rich in ores and has low hazard level**
 ## Mars
 **Currently in heavy development, there might be many bugs, only for testing, and may be changed at any time**
